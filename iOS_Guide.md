@@ -28,9 +28,9 @@
 
 ### SDK 다운로드
 
-**[[iOS Pub SDK Download v.1.22-dynamic](./sdk/TnkPubSdk.v.1.22-dynamic.zip)]**
+**[[iOS Pub SDK Download v.1.28-static](./sdk/TnkPubSdk.v.1.28-static.zip)]**
 
-**[[iOS Pub SDK Download v.1.22-static](./sdk/TnkPubSdk.v.1.22-static.zip)]**
+> 최소 지원 버전: **iOS 15.0** (v.1.28 부터). 앱의 Minimum Deployments 를 iOS 15.0 이상으로 설정해주세요.
 
 ### 프레임워크 등록
 
@@ -670,7 +670,7 @@ extension NativeDaTestVC : TnkAdListener
 
 ### 리워드 동영상 광고 (Reward Video Ad)
 
-> ⚠️ `TnkRewardVideoItem` 은 **iOS 13.0 이상**에서만 사용할 수 있습니다 (`@available(iOS 13.0, *)`). 앱의 최소 지원 버전이 iOS 13 미만이라면 `#available(iOS 13, *)` / `API_AVAILABLE(ios(13.0))` 로 분기 처리해주세요.
+> ⚠️ `TnkRewardVideoItem` 은 `@available(iOS 13.0, *)` 로 선언되어 있습니다. SDK v.1.28 부터 최소 지원 버전이 iOS 15.0 이므로 별도 분기 없이 사용할 수 있습니다. 이전 버전 SDK 를 iOS 13 미만 앱에서 사용하는 경우에만 `#available(iOS 13, *)` / `API_AVAILABLE(ios(13.0))` 로 분기 처리해주세요.
 
 리워드 동영상 광고는 전용 클래스인 `TnkRewardVideoItem` 으로 생성합니다. `TnkInterstitialAdItem` 으로 `TEST_REWARD_V` 등 리워드 지면을 요청하는 방식은 사용하지 마세요 — 반드시 `TnkRewardVideoItem` 을 사용해야 합니다.
 
