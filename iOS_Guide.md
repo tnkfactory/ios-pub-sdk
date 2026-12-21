@@ -29,7 +29,7 @@
 
 ### SDK 다운로드
 
-**[[iOS Pub SDK Download v.1.29-static](./sdk/TnkPubSdk.v.1.29-static.zip)]**
+**[[iOS Pub SDK Download v.1.30-static](./sdk/TnkPubSdk.v.1.30-static.zip)]**
 
 > 최소 지원 버전: **iOS 15.0** (v.1.28 부터). 앱의 Minimum Deployments 를 iOS 15.0 이상으로 설정해주세요.
 
